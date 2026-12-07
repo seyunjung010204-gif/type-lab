@@ -1,0 +1,16 @@
+{
+  "name": "type-lab",
+  "version": "1.0.0",
+  "description": "유형공방: 심리테스트 사이트",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "images": "node scripts/images.mjs",
+    "check": "node scripts/check.mjs",
+    "dev": "node scripts/build.mjs && cd dist && python3 -m http.server 8765"
+  },
+  "devDependencies": {
+    "pretendard": "^1.3.9"
+  },
+  "private": true,
+  "type": "module"
+}
