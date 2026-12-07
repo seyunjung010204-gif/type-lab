@@ -3,7 +3,7 @@ export default {
   name: '유형공방',
   tagline: '가볍게 해 보는 유형 테스트',
   // 실제 도메인을 사면 바꾼다 (공유 미리보기 이미지 주소에 쓰임). 빌드 때 BASE_URL 환경 변수가 있으면 그걸 쓴다.
-  baseUrl: process.env.BASE_URL || 'https://type-lab.vercel.app',
+  baseUrl: process.env.BASE_URL || 'https://type-lab-theta.vercel.app',
   // 구글 애드센스 승인 후: 'ca-pub-0000000000000000'
   adsenseClient: process.env.ADSENSE_CLIENT || '',
   // 카카오 개발자 사이트의 JavaScript 키 (카카오톡 공유 버튼). 비어 있으면 버튼을 숨긴다.
